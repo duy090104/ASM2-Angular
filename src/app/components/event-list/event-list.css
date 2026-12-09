@@ -1,0 +1,74 @@
+
+.container {
+  width: 95%;
+  margin: 30px auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+h3 {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background: #333;
+  color: white;
+}
+
+img {
+  object-fit: cover;
+}
+
+.btn-add, .btn-edit, .btn-delete {
+  display: inline-block;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  text-decoration: none;
+  cursor: pointer;
+  color: white;
+}
+
+.btn-add {
+  background: #007bff;
+}
+
+.btn-edit {
+  background: orange;
+}
+
+.btn-delete {
+  background: red;
+  margin-left: 5px;
+}
+
+.active {
+  color: green;
+  font-weight: bold;
+}
+
+.inactive {
+  color: gray;
+  font-weight: bold;
+}
+
+.empty {
+  text-align: center;
+}

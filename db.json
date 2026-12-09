@@ -1,0 +1,35 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "name": "Hội thảo Angular 21",
+      "time": 1765000000,
+      "status": true,
+      "image": "https://picsum.photos/400/200",
+      "type": "Công nghệ"
+    },
+    {
+      "id": 2,
+      "name": "Sự kiện âm nhạc",
+      "time": 1766000000,
+      "status": false,
+      "image": "https://picsum.photos/401/200",
+      "type": "Giải trí"
+    },
+    {
+      "id": 3,
+      "name": "Hội nghị sinh viên",
+      "time": 1767000000,
+      "status": true,
+      "image": "https://picsum.photos/402/200",
+      "type": "Giáo dục"
+    }
+  ],
+  "users": [
+    {
+      "email": "duy090104a@gmail.com",
+      "password": "$2a$10$ni5G1VgUS5aO4qdpLmCweep6DiNa52A78CKxDaUCO.6J.zl7S.p76",
+      "id": 1
+    }
+  ]
+}
